@@ -3,8 +3,21 @@
 ## Overview
 This project scrapes book data from [Books to Scrape](https://books.toscrape.com), a website built for practicing web scraping, and saves it as a clean dataset (CSV) ready for analysis.
 
+## Result
+**1,000 books** collected from all 50 catalogue pages, each with its category.
+
+Sample of the dataset (first 5 rows of `books_dataset.csv`):
+
+| title | price_gbp | rating | in_stock | category |
+|-------|-----------|--------|----------|----------|
+| A Light in the Attic | 51.77 | 3 | True | Poetry |
+| Tipping the Velvet | 53.74 | 1 | True | Historical Fiction |
+| Soumission | 50.10 | 1 | True | Fiction |
+| Sharp Objects | 47.82 | 4 | True | Mystery |
+| Sapiens: A Brief History of Humankind | 54.23 | 5 | True | History |
+
 ## Dataset
-`books_dataset.csv` contains **1,000 books** collected from all 50 catalogue pages.
+`books_dataset.csv` columns:
 
 | Column | Description |
 |--------|-------------|
@@ -38,7 +51,9 @@ python books_scraper.py
 Set `FETCH_CATEGORY = False` in the script for a faster run without categories.
 
 ## Next Steps
-This dataset will be used for Exploratory Data Analysis (EDA) and Data Visualization in the following tasks.
+This dataset is used in the next tasks:
+- Task 2: Exploratory Data Analysis (EDA)
+- Task 3: Data Visualization (dashboard)
 
 ---
 Built as part of the CodeAlpha Data Analytics Internship.
